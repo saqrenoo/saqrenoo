@@ -1,16 +1,15 @@
-## Hi there 👋
+# Mustafa Sakr
 
-<!--
-**mustafasakr1111-web/mustafasakr1111-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+HR Business Partner at **Mass Distribution** (HORECA enablers), based in New Cairo, Egypt.
 
-Here are some ideas to get you started:
+I work on the people side of the business: recruitment, contracts and employee affairs. Before HR I spent five-plus years in sales, which is where I learned how businesses actually earn their numbers.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Now:** HR Business Partner, Mass Distribution
+
+**Before:** HR Business Partner at RichBake, HR Specialist at Hawaii, and sales roles at Rockal and Ben Soliman
+
+**Focus:** recruitment, contracts, employee relations
+
+**Languages:** Arabic (native), English (professional), Turkish (beginner)
+
+Find me on [LinkedIn](https://www.linkedin.com/in/saqrenoo).
